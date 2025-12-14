@@ -10,3 +10,6 @@
 
 # 3. Push the commit to GitHub
 git push
+
+# TO RUN
+./grade_calculator
