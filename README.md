@@ -1,2 +1,0 @@
-# GradeCalculatorCosc
-Grade Calculator
