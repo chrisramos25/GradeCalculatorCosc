@@ -66,12 +66,12 @@ int main() {  //this is the start of the main function (entry point of the code)
     D_percentage = (D_points / total_course_points) * 100;
 
 
-    cout << "The Grading Scheme You Input\n";  //prints out the message
-    cout << "Total Points Possible in the Course: " << total_course_points << '\n';  //prints out a message AND prints ou the NEW digit that the user inputted into for total_course_points
-    cout << "Points needed for an 'A' : "  << '\t' << A_points << " or " << A_percentage << '%' << '\n';  //prints out message and new assigned digit. 't' tabs then we insert the reassigned A_points then we insert ' or ' and then insert the symbol 
-    cout << "Points needed for a 'B'  : "  << '\t' << B_points << " or " << B_percentage << '%' << '\n';  //prints out message and new assigned digit
-    cout << "Points needed for a 'C'  : "  << '\t' << C_points << " or " << C_percentage << '%' << '\n';  //prints out message and new assigned digit
-    cout << "Points needed for a 'D'  : "  << '\t' << D_points << " or " << D_percentage << '%' << '\n';  //prints out message and new assigned digit
+    std::cout << "The Grading Scheme You Input\n";  //prints out the message
+    std::cout << "Total Points Possible in the Course: " << total_course_points << '\n';  //prints out a message AND prints ou the NEW digit that the user inputted into for total_course_points
+    std::cout << "Points needed for an 'A' : "  << '\t' << A_points << " or " << A_percentage << '%' << '\n';  //prints out message and new assigned digit. 't' tabs then we insert the reassigned A_points then we insert ' or ' and then insert the symbol 
+    std::cout << "Points needed for a 'B'  : "  << '\t' << B_points << " or " << B_percentage << '%' << '\n';  //prints out message and new assigned digit
+    std::cout << "Points needed for a 'C'  : "  << '\t' << C_points << " or " << C_percentage << '%' << '\n';  //prints out message and new assigned digit
+    std::cout << "Points needed for a 'D'  : "  << '\t' << D_points << " or " << D_percentage << '%' << '\n';  //prints out message and new assigned digit
 
 
     cout << "\nGrade Calculation Output\n"; //prints the words grade calculation output
@@ -101,7 +101,7 @@ int main() {  //this is the start of the main function (entry point of the code)
 
 
 
-    cout << "\nScores entered:\n";
+    std::cout << "\nScores entered:\n";
     for (size_t i=0; i < assignment_scores.size(); ++i) { //n-1 
         cout << std::setw(35) << "Assignment " << (i + 1) << ": " << assignment_scores[i] << '\n'; //setting width, the i+1 is to compesate for the n-1
     }
