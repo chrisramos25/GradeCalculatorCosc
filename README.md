@@ -10,6 +10,16 @@
 * Individual Assignment Scores
 
 
+# Build and run
+
+Install a C++ compiler and GNU Make, then run these commands from the repository
+folder:
+
+```sh
+make
+make run
+```
+
 # Step 1
 
 You will be prompted to enter the total number of points possible in the course.
